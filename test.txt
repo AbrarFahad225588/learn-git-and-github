@@ -1,0 +1,6 @@
+Get-ChildItem -Force
+
+
+sala bhalo ho 
+
+ami bhalo na 
