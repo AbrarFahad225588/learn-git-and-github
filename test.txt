@@ -1,6 +1,5 @@
-Get-ChildItem -Force
-
-
-sala bhalo ho 
-
-ami bhalo na 
+git init
+git stage
+git add.
+git restore
+git commit -m "commit text"
